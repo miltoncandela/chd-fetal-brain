@@ -1,0 +1,14 @@
+GI_Avg.M.VolIn_L
+GI_Avg.M.Depth_L
+GI_Avg.M.VolCP_Avg
+Area_L.M.VolIn_R
+Area_L.M.GI_R
+Area_L.M.Depth_R
+Area_L.M.Depth_Avg
+Area_L.M.aMC_Avg
+Area_R.M.VolIn_L
+Area_R.M.VolIn_R
+Area_R.M.GI_Avg
+Area_R.M.Depth_R
+Area_R.M.aMC_R
+Area_R.M.VolIn_Avg

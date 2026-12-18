@@ -1,0 +1,9 @@
+VolIn_R
+GI_L
+aMC_L
+Area_Avg
+VolIn_L.L
+aMC_L.L
+aMC_R.L
+VolCP_Avg.L
+Depth_Avg.L
